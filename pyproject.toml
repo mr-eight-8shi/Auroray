@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "auroray"
+version = "0.1.0"
+description = "auroray - Lightweight HSV patch-based boundary candidate filter"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "opencv-python",
+    "matplotlib",
+    "torch",
+    "torchvision",
+    "tqdm",
+    "pillow",
+]
+
+[project.scripts]
+auroray = "auroray.main:cli"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/auroray"]

@@ -1,0 +1,5 @@
+[app]
+dataset_dir = "dataset"
+log_dir = "log"
+space_dir = "space"
+bsds500_mat_dir = "dataset/BSDS500_mat"
