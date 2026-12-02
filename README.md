@@ -1,7 +1,7 @@
-# Nano AI — auroray
+# auroray
 
 **A tiny label-free boundary filter that extracts representative boundaries from local boundary formation conditions without object categories or human annotations**
-<img width="3892" height="1934" alt="summary_grid_001" src="https://github.com/user-attachments/assets/73cd2eca-d39e-4614-b76a-d1c02cbe8908" />
+<img width="2372" height="1906" alt="result_003" src="https://github.com/user-attachments/assets/e893e309-eca5-4549-972d-802f18f9ccb0" /># Nano AI — auroray
 
 Going against the trend toward massive ("macro") models, `auroray` is the first release in a line of **nano AI (ultra-compact 16×16×3 local patch filters)**. It builds on the hypothesis that cues for object shells appear in local visual changes—such as occlusion, shading, continuity, camouflage, and background assimilation—even without high-level semantic understanding or object category knowledge.
 
@@ -154,9 +154,10 @@ Enter choice:
 
 ------------------------------------
 # ナノAI — auroray（オーロレイ）
+<img width="2372" height="1906" alt="result_003" src="https://github.com/user-attachments/assets/e893e309-eca5-4549-972d-802f18f9ccb0" /># Nano AI — auroray
 
 **物体カテゴリや人手ラベルを使わず、局所的な境界成立条件から代表境界を抽出する超小型フィルター**
-<img width="3892" height="1934" alt="summary_grid_001" src="https://github.com/user-attachments/assets/73cd2eca-d39e-4614-b76a-d1c02cbe8908" />
+<img width="2372" height="1906" alt="result_003" src="https://github.com/user-attachments/assets/fccc39d3-32ec-41ee-899a-b9e8084a3ee9" />
 
 巨大モデル（マクロ化）の逆を行く**超小型AI（16×16×3 局所パッチフィルター）**の第一弾です。大域的な意味理解や物体カテゴリを知らなくても、遮蔽・陰影・連続性・迷彩や背景同化といった局所的な見えの変化に外殻の手がかりが現れるはず――という仮説から生まれました。
 
